@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#a8d1c3">
+	<title>Adventure level | Wordwise</title>
+	<link rel="stylesheet" href="adventure-level.css">
+</head>
+<body>
+	<header class="game-header">
+		<a class="back-link" id="map-link" href="adventure.html">&larr; Level map</a>
+		<div class="game-brand"><span class="brand-mark" aria-hidden="true"></span>Wordwise <span>Adventure</span></div>
+		<p class="save-label" id="save-label" role="status">Progress saved to server</p>
+	</header>
+	<main class="level-shell">
+		<section class="game-intro" id="game-intro" aria-labelledby="level-title">
+			<div class="intro-copy"><p class="panel-kicker">Ready to explore</p><h1 id="level-title">Level 1</h1></div>
+			<img class="intro-character" src="rightrun_005.png" alt="Your adventure character">
+			<button class="game-button primary-button" id="start-button" type="button">Enter map</button>
+		</section>
+		<section class="game-play" id="game-play" aria-label="Adventure map" hidden>
+			<div class="pixel-scene" id="pixel-scene">
+				<div class="game-world" id="game-world">
+					<img class="map-background" src="background.png" alt="">
+					<img class="world-player" id="world-player" src="rightrun_005.png" data-costume="starter" alt="Your pixel character">
+				</div>
+			</div>
+			<div class="movement-hint" aria-label="Movement controls">
+				<span>↑ Jump · Q Teleport</span><span>← → Move</span>
+			</div>
+			<section class="level-finish" id="level-finish" aria-live="polite" hidden>
+				<h2 id="finish-title"></h2>
+				<a class="game-button primary-button" id="finish-link" href="adventure.html">Back to levels</a>
+			</section>
+		</section>
+	</main>
+	<script src="User.js" defer></script>
+	<script src="adventure-data.js" defer></script>
+	<script src="adventure-freeplay.js" defer></script>
+</body>
+</html>
